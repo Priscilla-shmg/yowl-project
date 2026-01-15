@@ -1,0 +1,1 @@
+We tried to make it more easier and well structured to use has as a student, as a teacher or as the admnistration.
