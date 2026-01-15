@@ -1,4 +1,4 @@
-#Persona 1 – Lisa Jackson.
+#Persona – Lisa Jackson.
 
 ##Profile
 -Âge : 45 ans

@@ -1,4 +1,4 @@
-#Persona 1 – Marine Dubois.
+#Persona – Marine Dubois.
 
 ##Profile
 -Âge : 35 ans
