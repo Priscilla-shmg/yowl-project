@@ -1,7 +1,11 @@
-#User Journey - Lisa Jackson
-**Scenario **
+# User Journey - Lisa Jackson
+
+**Scenario**
+
 Lisa se prépare pour une journée type de professeure dans son établissement scolaire.
-**Expectations **
+
+**Expectations**
+
 Être plus performante, avoir plus de temps pour faire des suivis individuels et répondre aux questions en dehors des cours.
 
 ## Journey step by step
@@ -20,9 +24,12 @@ Ensuite, el va dans ses messages personnels que ou elle a quelques messages de s
 Pour préparer un des ses cours elle poste une vidéo sur l’onglet Library pour que les élèves de son cours regardent avant le cours et réaliser une thématique autour de la vidéo en question.
 Ensuite elle partage la vidéo dans le groupe de la classe correspondante.
 
-**Friction points **
+**Friction points**
+
 -Absence d’un onglet planning.
 -La partie Library contient uniquement des vidéos.
-**Opportunities **
+
+**Opportunities**
+
 -Créer un onglet planning ou les professeurs puissent organiser mieux leurs journées et les cours suivre en intégrant une to-do liste a ce planning.
 -Intégrer dans la Library d’autre genre de support pédagogique comme des PDF et des liens de sites éducatifs.
