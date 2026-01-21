@@ -1,23 +1,20 @@
 # MOSCOW MATRIX
 
 
+Luxe :
+    Système de roue pour savoir quoi réviser
 
-+---------------+---------------+---------------+---------------------+
-|               |               |               |                     |
-|     Luxe      |   Confort     |   Essentiel   |        Vital        |  
-|               |               |               |                     |
-+---------------+---------------+---------------+---------------------+
-|               |               |               |                     |
-|Système de roue|  Mode sombre  |   Devoirs     |   Emploi du temps   |
-|  pour savoir  |               |               |                     |
-|  quoi réviser |               |   Chat vocal  |   Notifications     |
-|               |               |               |                     |
-|               |               |               |   Messages/groupes  |
-|               |               |               |                     |
-|               |               |               |   Librairie         |
-|               |               |               |                     |
-|               |               |               |   Admin rôle        |
-|               |               |               |                     |
-|               |               |               |   Accès au notes    |
-+---------------+---------------+---------------+---------------------+
-    
+Confort :
+    Mode sombre
+
+Essentiel :
+    Devoirs
+    Chat vocal
+
+Vital :
+    Emploi du temps
+    Notifications
+    Messages/groupes
+    Librairie
+    Admin rôle
+    Accès au notes
