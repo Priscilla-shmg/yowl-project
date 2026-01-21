@@ -8,6 +8,8 @@ I/ User overflow
 4 - Reçevoir des notifications
 5 - Accès au messages/groupes (lire, écrire, vréer des groupes)
 5 - Accès au notes
+6 - Accès à la librairie 
+7 - Les profs peuvent upload des vidéos de cours et des documents
 
 
 II/ Essential screens
