@@ -1,0 +1,169 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+}
+
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 10vh;
+    min-height: 60px;
+    background-color: #011936;
+    color: #fff708;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2vh;
+    z-index: 1000;
+}
+
+
+nav {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    width: clamp(160px, 18vw, 240px);
+    background-color: #011936;
+    padding-top: 10vh;
+    color: white;
+}
+
+
+nav a {
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    font-size: clamp(14px, 1.5vw, 18px);
+    width: 100%;
+    transition: background-color 300ms;
+}
+
+nav a:hover {
+    background-image: linear-gradient(
+        to right,
+        #011936,
+        #4b5561,
+        #fff708
+    );
+}
+
+
+main {
+    margin-left: clamp(160px, 18vw, 240px);
+    margin-top: 10vh;
+    flex: 1;
+    height: calc(100vh - 10vh);
+}
+
+
+.content {
+    display: flex;
+    height: 100%;
+}
+
+
+.conversations {
+    width: clamp(240px, 32vw, 380px);
+    min-width: 220px;
+    background: #fff;
+    padding: 20px;
+    border-right: 1px solid #eee;
+    overflow-y: auto;
+}
+
+.conversations h2 {
+    margin: 0;
+    color: #011936;
+    font-size: clamp(18px, 2vw, 22px);
+}
+
+.descript {
+    color: #777;
+    font-size: clamp(12px, 1.5vw, 14px);
+    margin-bottom: 15px;
+}
+
+.conversations input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid #011936;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+
+.chat-item {
+    display: flex;
+    gap: 12px;
+    padding: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.chat-item:hover {
+    background: #d7e5f7;
+}
+
+
+
+.chat-item p {
+    font-size: clamp(13px, 1.6vw, 14px);
+    color: #555;
+    margin: 4px 0;
+}
+
+.chat-item small {
+    color: #999;
+    font-size: 12px;
+}
+
+.circle {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #e5e5e5;
+    display: grid;
+    place-items: center;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+
+.chat {
+    flex: 1;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+    color: #777;
+    font-size: clamp(14px, 2vw, 18px);
+    background: #fafafa;
+}
+
+
+@media (max-width: 600px) {
+    nav {
+        width: 160px;
+    }
+
+    main {
+        margin-left: 160px;
+    }
+
+    .conversations {
+        padding: 12px;
+    }
+}
