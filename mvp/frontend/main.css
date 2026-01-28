@@ -272,3 +272,55 @@ body {
     left: 0;
   }
 }
+
+.chat-box {
+    display: none;
+    width: 100%;
+    height: 100%;
+    background: #fafafa;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+#open-chat-1:checked ~ main .chat p {
+    display: none;
+}
+
+#open-chat-1:checked ~ main .chat .chat-box {
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-header {
+    padding: 15px;
+    background: #011936;
+    color: #fff708;
+    font-weight: bold;
+}
+
+.messages {
+    flex: 1;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.bubble {
+    max-width: 65%;
+    padding: 10px 14px;
+    border-radius: 14px;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.received {
+    background: #e5e5e5;
+    align-self: flex-start;
+}
+
+.sent {
+    background: #d7e5f7;
+    align-self: flex-end;
+}
+
