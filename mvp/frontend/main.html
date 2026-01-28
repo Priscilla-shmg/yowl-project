@@ -21,14 +21,10 @@
 
   <body>
     <div class="d-flex vh-100">
-      <!-- menu  -->
+      <!-- ici menu  -->
 
       <aside id="sidebar">
         <h4 class="mb-4">Omunitrix</h4>
-
-        <select class="form-select mb-4">
-          <option>Admin User</option>
-        </select>
 
         <button class="nav-btn active" onclick="showPage('dashboard')">
           <i class="fa-solid fa-table-columns"></i> Dashboard
@@ -43,7 +39,7 @@
         </button>
 
         <button class="nav-btn" onclick="showPage('users')">
-          <i class="fa-solid fa-users"></i> Users
+          <i class="fa-solid fa-users"></i> Users Management
         </button>
 
         <button class="nav-btn" onclick="showPage('groups')">
@@ -61,7 +57,7 @@
 
           <section id="dashboard" class="page">
             <div class="container-fluid">
-              <h2>Welcome back, Daniel</h2>
+              <h2>Welcome !</h2>
               <p class="text-muted">Here's your learning progress.</p>
 
               <div class="row g-4 mt-2">
@@ -174,29 +170,396 @@
           <!-- ici les messages -->
 
           <section id="messages" class="page d-none">
-            <h2>Messages</h2>
-            <p>Inbox coming soon…</p>
+            <div class="conversations">
+              <h2>Messages</h2>
+              <p class="descript">
+                Communicate with teachers, students, and staff
+              </p>
+
+              <input type="search" placeholder="Search conversations..." />
+
+              <div class="chat-item">
+                <label class="circle">DSJ</label>
+                <div>
+                  <strong>Dr. Sarah Johnson</strong>
+                  <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  </p>
+                  <small>10:30</small>
+                </div>
+              </div>
+
+              <div class="chat-item">
+                <label class="circle">MC</label>
+                <div>
+                  <strong>Michael Chen</strong>
+                  <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  </p>
+                  <small>09:15</small>
+                </div>
+              </div>
+
+              <div class="chat-item">
+                <label class="circle">PDM</label>
+                <div>
+                  <strong>Prof. David Martinez</strong>
+                  <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  </p>
+                  <small>16:45</small>
+                </div>
+              </div>
+
+              <div class="chat-item">
+                <label class="circle">EW</label>
+                <div>
+                  <strong>Emma Wilson</strong>
+                  <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  </p>
+                  <small>14:20</small>
+                </div>
+              </div>
+
+              <div class="chat-item">
+                <label class="circle">A.O</label>
+                <div>
+                  <strong>Admin Office</strong>
+                  <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  </p>
+                  <small>11:00</small>
+                </div>
+              </div>
+            </div>
+
+            <div class="chat">
+              <p>Select a conversation to start messaging</p>
+            </div>
           </section>
 
           <!-- ici la library -->
 
           <section id="library" class="page d-none">
             <h2>Library</h2>
-            <p>Course resources</p>
+            <p>Browse educational videos and documents by category</p>
+            <input type="text" placeholder="Search library" class="text" />
+            <section>
+              <button>All</button>
+              <button>Computer Science</button>
+              <button>Mathematics</button>
+              <button>Physics</button>
+              <button>Chemistry</button>
+              <button>Biology</button>
+              <button>Engineering</button>
+              <button>Business</button>
+              <button>Languages</button>
+            </section>
+
+            <section>
+              <h2>Videos</h2>
+              <button>Upload Video</button>
+            </section>
+
+            <div class="video-grid">
+              <div class="video-card">
+                <div class="video-thumbnail"></div>
+                <div class="video-info">
+                  <h3>Introduction to Data Structures</h3>
+                  <span class="category">Computer Science</span>
+                  <p>
+                    Learn the fundamentals of data structures including arrays,
+                    linked lists, stacks, and queues.
+                  </p>
+                  <div class="meta">
+                    <span>Prof. Robert Chen</span>
+                    <span>45:30</span>
+                  </div>
+                </div>
+              </div>
+              <div class="video-card">
+                <div class="video-thumbnail"></div>
+                <div class="video-info">
+                  <h3>Advanced Algorithms</h3>
+                  <span class="category">Computer Science</span>
+                  <p>
+                    Deep dive into sorting algorithms, graph algorithms, and
+                    dynamic programming.
+                  </p>
+                  <div class="meta">
+                    <span>Dr. Lisa Anderson</span>
+                    <span>62:15</span>
+                  </div>
+                </div>
+              </div>
+              <div class="video-card">
+                <div class="video-thumbnail"></div>
+                <div class="video-info">
+                  <h3>Calculus I - Derivatives</h3>
+                  <span class="category">Mathematics</span>
+                  <p>
+                    Understanding derivatives, limits, and their applications.
+                  </p>
+                  <div class="meta">
+                    <span>Dr. Michael Brown</span>
+                    <span>38:45</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <section>
+              <h2>Documents</h2>
+              <button>Upload Document</button>
+            </section>
+
+            <div class="document-grid">
+              <div class="document-card">
+                <div class="document-info">
+                  <h3>Data Structures Study Guide</h3>
+                  <span class="category">Computer Science</span>
+                  <p>
+                    Comprehensive study guide covering all major data
+                    structures.
+                  </p>
+                  <div class="meta">
+                    <span>Dr. Sarah Johnson</span>
+                    <span>PDF • 543 downloads</span>
+                  </div>
+                </div>
+              </div>
+              <div class="document-card">
+                <div class="document-info">
+                  <h3>Calculus Problem Set</h3>
+                  <span class="category">Mathematics</span>
+                  <p>
+                    Practice problems for derivatives, integrals, and series.
+                  </p>
+                  <div class="meta">
+                    <span>Dr. Emily White</span>
+                    <span>PDF • 892 downloads</span>
+                  </div>
+                </div>
+              </div>
+              <div class="document-card">
+                <div class="document-info">
+                  <h3>Quantum Mechanics Notes</h3>
+                  <span class="category">Physics</span>
+                  <p>
+                    Detailed lecture notes covering quantum mechanics
+                    fundamentals.
+                  </p>
+                  <div class="meta">
+                    <span>Prof. Robert Chen</span>
+                    <span>PDF • 678 downloads</span>
+                  </div>
+                </div>
+              </div>
+            </div>
           </section>
 
           <!-- ici les users -->
 
           <section id="users" class="page d-none">
             <h2>User Management</h2>
-            <p>Admin panel</p>
+            <p class="text-muted">
+              Manage students, teachers, and administrators
+            </p>
+
+            <div class="row g-4 mb-4">
+              <div class="col-md-3">
+                <div class="card p-3">
+                  <h6>Total Users</h6>
+                  <h3>8</h3>
+                </div>
+              </div>
+
+              <div class="col-md-3">
+                <div class="card p-3">
+                  <h6>Students</h6>
+                  <h3>4</h3>
+                </div>
+              </div>
+
+              <div class="col-md-3">
+                <div class="card p-3">
+                  <h6>Teachers</h6>
+                  <h3>3</h3>
+                </div>
+              </div>
+
+              <div class="col-md-3">
+                <div class="card p-3">
+                  <h6>Admins</h6>
+                  <h3>1</h3>
+                </div>
+              </div>
+            </div>
+
+            <div class="card mb-4 p-3">
+              <div class="d-flex gap-3">
+                <input
+                  id="searchUser"
+                  class="form-control"
+                  placeholder="Search by name"
+                />
+
+                <select class="form-select w-25">
+                  <option>All Roles</option>
+                  <option>Teacher</option>
+                  <option>Student</option>
+                </select>
+
+                <button class="btn btn-dark" onclick="addUser()">
+                  <i class="fa-solid fa-user-plus"></i> Add User
+                </button>
+              </div>
+            </div>
+
+            <div class="card">
+              <table class="table mb-0">
+                <thead>
+                  <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Role</th>
+                    <th>Department</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+
+                <tbody id="userTable">
+                  <tr>
+                    <td>Dr. Sarah Johnson</td>
+                    <td>sarah.johnson@university.edu</td>
+                    <td>
+                      <span class="badge bg-light text-dark">Teacher</span>
+                    </td>
+                    <td>Computer Science</td>
+                    <td><span class="badge bg-dark">Active</span></td>
+                    <td>
+                      <button class="btn btn-sm" onclick="editUser(this)">
+                        <i class="fa-solid fa-pen"></i>
+                      </button>
+
+                      <button
+                        class="btn btn-sm text-danger"
+                        onclick="deleteUser(this)"
+                      >
+                        <i class="fa-solid fa-trash"></i>
+                      </button>
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td>Prof. David Martinez</td>
+                    <td>david.martinez@university.edu</td>
+                    <td>
+                      <span class="badge bg-light text-dark">Teacher</span>
+                    </td>
+                    <td>Mathematics</td>
+                    <td><span class="badge bg-dark">Active</span></td>
+                    <td>
+                      <button class="btn btn-sm" onclick="editUser(this)">
+                        <i class="fa-solid fa-pen"></i>
+                      </button>
+
+                      <button
+                        class="btn btn-sm text-danger"
+                        onclick="deleteUser(this)"
+                      >
+                        <i class="fa-solid fa-trash"></i>
+                      </button>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
           </section>
 
-          <!-- ici les groupes -->
-
           <section id="groups" class="page d-none">
-            <h2>Groups</h2>
-            <p>Student groups</p>
+            <div class="row g-4">
+              <div class="col-lg-3">
+                <div class="card h-100">
+                  <div class="card-body">
+                    <h6><i class="fa-solid fa-laptop"></i> Computer Science</h6>
+
+                    <small class="text-muted">TEXT CHANNELS</small>
+
+                    <ul class="list-unstyled mt-2">
+                      <li class="fw-bold" type="button"># general</li>
+                      <li type="button"># announcements</li>
+                      <li type="button"># assignments</li>
+                    </ul>
+
+                    <small class="text-muted">VOICE CHANNELS</small>
+
+                    <ul class="list-unstyled">
+                      <li type="button">
+                        <i class="fa-solid fa-volume-high"></i>
+                        study-group
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-lg-9">
+                <div class="card h-100">
+                  <div class="card-header">
+                    <strong># general</strong>
+                    <div class="text-muted small">General discussion</div>
+                  </div>
+
+                  <div class="card-body chat">
+                    <div class="message">
+                      <div class="avatar">DSJ</div>
+                      <div>
+                        <strong>Dr. Sarah Johnson</strong>
+                        <span class="badge bg-light text-dark">Teacher</span>
+                        <small class="text-muted ms-2">09:00</small>
+                        <p>
+                          Welcome to the Computer Science group! Feel free to
+                          ask questions here.
+                        </p>
+                      </div>
+                    </div>
+
+                    <div class="message">
+                      <div class="avatar">MC</div>
+                      <div>
+                        <strong>Michael Chen</strong>
+                        <span class="badge bg-light text-dark">Student</span>
+                        <small class="text-muted ms-2">09:15</small>
+                        <p>
+                          Thanks! Excited to learn more about algorithms this
+                          semester.
+                        </p>
+                      </div>
+                    </div>
+
+                    <div class="message">
+                      <div class="avatar">EW</div>
+                      <div>
+                        <strong>Emma Wilson</strong>
+                        <span class="badge bg-light text-dark">Student</span>
+                        <small class="text-muted ms-2">10:30</small>
+                        <p>Does anyone have notes from last lecture?</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="card-footer">
+                    <input
+                      class="form-control"
+                      placeholder="Message #general"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
           </section>
         </main>
       </div>
