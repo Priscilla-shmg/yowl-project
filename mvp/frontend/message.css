@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 
 * {
     box-sizing: border-box;
@@ -167,3 +168,57 @@ main {
         padding: 12px;
     }
 }
+=======
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    height: 100vh;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 10vh;
+    background-color: rgb(57, 94, 57);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2vh;
+    z-index: 1000;
+}
+
+nav {
+    width: 20vh;
+    background-color: rgb(118, 111, 82);
+    padding-top: 10vh;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    color: white;
+}
+
+a {
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    font-size: larger;
+    width: 0vh;
+    transition: width 500ms ;
+}
+
+a:hover{ 
+    background-image: linear-gradient(to right, rgb(147, 147, 238),  rgb(147, 147, 238),  rgb(147, 147, 238, 0));
+    width: 15vh;
+}
+
+main {
+    margin-left: 22vh;
+    margin-top: 12vh;
+}
+>>>>>>> Stashed changes

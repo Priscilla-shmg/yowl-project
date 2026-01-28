@@ -2,7 +2,7 @@
 
 I/ User overflow
 
-1 - Connexion
+1 - Connexion 
 2 - Arrivée sur le dashboard (devoirs + emploi du temps etc)
 3 - Accès au devoirs et à l'emploi du temps
 4 - Reçevoir des notifications

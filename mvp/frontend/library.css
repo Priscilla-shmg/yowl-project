@@ -1,0 +1,119 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    height: 100vh;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 10vh;
+    background-color: rgb(57, 94, 57);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2vh;
+    z-index: 1000;
+}
+
+nav {
+    width: 20vh;
+    background-color: rgb(118, 111, 82);
+    padding-top: 10vh;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    color: white;
+}
+
+a {
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    font-size: larger;
+    width: 0vh;
+    transition: width 500ms;
+}
+
+a:hover { 
+    background-image: linear-gradient(to right, rgb(147, 147, 238), rgb(147, 147, 238), rgb(147, 147, 238, 0));
+    width: 15vh;
+}
+
+main {
+    margin-left: 22vh;
+    margin-top: 12vh;
+    padding: 20px;
+    flex: 1;
+    overflow-y: auto;
+}
+
+section {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+button {
+    padding: 10px 20px;
+    margin-right: 10px;
+    background-color: rgb(129, 174, 213);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: rgb(147, 147, 238);
+    color: white;
+}
+
+.text {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+
+.video-grid, .document-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.video-card, .document-card {
+    background: rgb(57, 94, 57);
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.video-card:hover, .document-card:hover {
+    transform: translateY(-5px);
+}
+
+.video-thumbnail {
+    width: 100%;
+    height: 180px;
+    background: #ddd;
+}
+
+.video-info, .document-content {
+    padding: 15px;
+}
+
+h2 {
+    margin-top: 30px;
+    color: rgb(57, 94, 57);
+}
