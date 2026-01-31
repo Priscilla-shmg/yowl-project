@@ -3,7 +3,7 @@ version: "3.9"
 services:
   db:
     image: mysql:8.0
-    container_name: etodo-db
+    container_name: yowl-db
     restart: always
     env_file: .env
     environment:
@@ -11,34 +11,40 @@ services:
       MYSQL_DATABASE: ${MYSQL_DATABASE}
       MYSQL_USER: ${MYSQL_USER}
       MYSQL_PASSWORD: ${MYSQL_PASSWORD}
-    ports:
-      - "3306:3306"
+
     volumes:
       - db_data:/var/lib/mysql
       - ./yowl.sql:/docker-entrypoint-initdb.d/yowl.sql:ro
 
+    networks:
+      - yowl-net
+
   backend:
-    build:
-      context: ./backend
-      dockerfile: Dockerfile
-    container_name: etodo-backend
+    build: ./backend
+    container_name: yowl-backend
     restart: always
     depends_on:
       - db
     env_file: .env
     ports:
       - "5000:5000"
+    networks:
+      - yowl-net
 
   frontend:
-    build:
-      context: ./Front-end
-      dockerfile: Dockerfile
-    container_name: etodo-frontend
+    build: ./Front-end
+
+    container_name: yowl-frontend
     restart: always
     depends_on:
       - backend
     ports:
       - "8080:80"
+    networks:
+      - yowl-net
 
 volumes:
   db_data:
+
+networks:
+  yowl-net:

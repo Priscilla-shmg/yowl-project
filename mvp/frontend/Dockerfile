@@ -1,10 +1,11 @@
 FROM nginx:alpine
 
-# Dossier servi par nginx
-WORKDIR /usr/share/nginx/html
+# Supprimer la configuration par defaut
 
-# On copie tout ton front (HTML/CSS/JS)
-COPY . .
+RUN rm -rf /usr/share/nginx/html/*
+
+# On copie tout le front (HTML/CSS/JS)
+COPY . /usr/share/nginx/html/
 
 EXPOSE 80
 

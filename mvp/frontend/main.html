@@ -59,12 +59,80 @@
       <div class="flex-grow-1">
         <header class="topbar">
           <h5>University Administration App</h5>
+          <div class="dropdown">
+            <button
+              class="btn d-flex align-items-center gap-2"
+              data-bs-toggle="dropdown"
+            >
+              <div class="text-end">
+                <div class="fw-bold">User</div>
+              </div>
+
+              <div
+                class="rounded-circle bg-secondary text-white d-flex align-items-center justify-content-center"
+                style="width: 40px; height: 40px"
+              >
+                AU
+              </div>
+            </button>
+
+            <ul class="dropdown-menu dropdown-menu-end shadow">
+              <li>
+                <button class="dropdown-item text-danger" onclick="logout()">
+                  LogOut
+                </button>
+              </li>
+            </ul>
+          </div>
         </header>
 
         <main class="p-4">
+          <!-- ici le feed  -->
+          <section id="feed" class="page">
+            <h2>Community Feed</h2>
+            <p class="text-muted">
+              Share updates, ask questions, and connect with your classmates.
+            </p>
+
+            <!-- CREATE POST -->
+
+            <div class="card p-4 mb-4">
+              <div class="d-flex gap-3">
+                <div class="avatar">A</div>
+
+                <div class="flex-grow-1">
+                  <strong id="feedUserName">User</strong>
+
+                  <textarea
+                    id="postContent"
+                    class="form-control mt-3"
+                    rows="4"
+                    placeholder="What's on your mind?"
+                  ></textarea>
+
+                  <select onchange="updateStatus(this.value)">
+                    <option value="available">🟢 Available</option>
+                    <option value="busy">🔴 Busy</option>
+                    <option value="pause">⏸ Pause</option>
+                    <option value="focus">🎯 Focus</option>
+                  </select>
+
+                  <div class="text-end mt-3">
+                    <button class="btn btn-secondary" onclick="createPost()">
+                      <i class="fa-solid fa-paper-plane"></i> Post
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- POSTS -->
+
+            <div id="feedPosts"></div>
+          </section>
           <!-- ici le dashboard -->
 
-          <section id="dashboard" class="page">
+          <section id="dashboard" class="page d-none">
             <div class="container-fluid">
               <h2>Welcome !</h2>
               <p class="text-muted">Here's your learning progress.</p>
