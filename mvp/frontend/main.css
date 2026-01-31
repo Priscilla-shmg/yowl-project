@@ -97,9 +97,10 @@ body {
 
 #sidebar {
   width: 240px;
-  background: white;
+  background: linear-gradient(135deg, #efcb21, #1092f2);
   padding: 20px;
   border-right: 1px solid #ddd;
+  color: white;
 }
 
 .logo {
@@ -128,12 +129,13 @@ body {
 }
 
 .topbar {
-  background: white;
+  background: linear-gradient(135deg, #efcb21, #1092f2);
   padding: 10px 20px;
   border-bottom: 1px solid #ddd;
   display: flex;
   align-items: center;
   justify-content: center;
+  color: white;
 }
 .video-grid,
 .document-grid {
@@ -277,53 +279,52 @@ body {
 }
 
 .chat-box {
-    display: none;
-    width: 100%;
-    height: 100%;
-    background: #fafafa;
-    border-radius: 12px;
-    overflow: hidden;
+  display: none;
+  width: 100%;
+  height: 100%;
+  background: #fafafa;
+  border-radius: 12px;
+  overflow: hidden;
 }
 
 #open-chat-1:checked ~ main .chat p {
-    display: none;
+  display: none;
 }
 
 #open-chat-1:checked ~ main .chat .chat-box {
-    display: flex;
-    flex-direction: column;
+  display: flex;
+  flex-direction: column;
 }
 
 .chat-header {
-    padding: 15px;
-    background: #011936;
-    color: #fff708;
-    font-weight: bold;
+  padding: 15px;
+  background: #011936;
+  color: #fff708;
+  font-weight: bold;
 }
 
 .messages {
-    flex: 1;
-    padding: 20px;
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
+  flex: 1;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
 }
 
 .bubble {
-    max-width: 65%;
-    padding: 10px 14px;
-    border-radius: 14px;
-    font-size: 14px;
-    line-height: 1.4;
+  max-width: 65%;
+  padding: 10px 14px;
+  border-radius: 14px;
+  font-size: 14px;
+  line-height: 1.4;
 }
 
 .received {
-    background: #e5e5e5;
-    align-self: flex-start;
+  background: #e5e5e5;
+  align-self: flex-start;
 }
 
 .sent {
-    background: #d7e5f7;
-    align-self: flex-end;
+  background: #d7e5f7;
+  align-self: flex-end;
 }
-

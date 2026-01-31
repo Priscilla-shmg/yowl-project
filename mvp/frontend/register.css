@@ -1,0 +1,68 @@
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #efcb21, #1092f2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  color: #ffffff;
+}
+a {
+  color: black;
+  text-decoration: underline;
+}
+.register-card {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.toggle-password {
+  border: none;
+  background: transparent;
+  position: absolute;
+  right: 12px;
+  top: 20%;
+}
+
+.error-message {
+  display: none;
+  font-size: 0.85rem;
+  color: #dc3545;
+}
+
+.strength-bar {
+  height: 6px;
+  background: #e9ecef;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 5px;
+}
+
+.strength-fill {
+  height: 100%;
+  width: 0;
+}
+
+.strength-weak {
+  background: #dc3545;
+}
+.strength-medium {
+  background: #ffc107;
+}
+.strength-strong {
+  background: #198754;
+}
+
+.invalid {
+  color: #dc3545;
+}
+.valid {
+  color: #198754;
+}
+
+#message p {
+  font-size: 0.8rem;
+  margin: 0;
+}

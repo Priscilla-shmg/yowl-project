@@ -4,55 +4,71 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>LOGIN PAGE</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
     <link rel="stylesheet" href="login.css" />
   </head>
   <body>
-    <div class="header">
-      <h1>LOGIN PAGE</h1>
-    </div>
-    <div class="container">
-      <div class="main-box">
-        <div class="form-box">
-          <h2>Enter your informations :</h2>
-          <form id="loginForm" action="main.html">
-            <div class="input-group">
-              <label for="email">E-mail</label>
-              <div class="input-wrapper">
-                <input type="email" name="Id" id="email" required />
-              </div>
-              <div class="error-message" id="emailError">
-                ❌ Veuillez entrer une adresse e-mail valide
-              </div>
-            </div>
-            <div class="input-group">
-              <label for="password">Password</label>
-              <div class="password-wrapper">
-                <input
-                  type="password"
-                  name="password"
-                  id="password"
-                  required
-                  minlength="12"
-                />
-                <button
-                  type="button"
-                  class="toggle-password"
-                  onclick="togglePassword('password')"
-                >
-                  👁️
-                </button>
-              </div>
-              <div class="error-message" id="passwordError">
-                ❌ Le mot de passe doit contenir au moins 12 caractères
-              </div>
-            </div>
-            <button type="submit" class="submit-btn">CONFIRM</button>
-          </form>
+    <header>
+      <h1 class="logo-1">
+        <img
+          class="logo"
+          src="YOWL_ICON-removebg-preview.png"
+          alt="icon"
+          width="100vh"
+          height="100vh"
+        />Omunitrix
+      </h1>
+    </header>
+    <div class="card login-card p-4">
+      <h2 class="text-center mb-4">Login</h2>
+
+      <form id="loginForm" action="main.html">
+        <!-- EMAIL -->
+        <div class="mb-3">
+          <label class="form-label">E-mail</label>
+          <input type="email" class="form-control" id="email" required />
+
+          <div class="error-message" id="emailError">
+            ❌ Veuillez entrer une adresse e-mail valide
+          </div>
         </div>
-        <div class="links-box">
-          <a href="password.html">Forgot password ?</a>
-          <a href="register.html">New account</a>
+
+        <!-- PASSWORD -->
+        <div class="mb-3 position-relative">
+          <label class="form-label">Password</label>
+
+          <input
+            type="password"
+            class="form-control"
+            id="password"
+            required
+            minlength="12"
+          />
+
+          <button
+            type="button"
+            class="toggle-password"
+            onclick="togglePassword('password')"
+          >
+            👁️
+          </button>
+
+          <div class="error-message" id="passwordError">
+            ❌ Le mot de passe doit contenir au moins 12 caractères
+          </div>
         </div>
+
+        <button type="submit" class="btn btn-dark w-100 mt-3">CONFIRM</button>
+      </form>
+
+      <div class="text-center mt-3">
+        <a href="password.html" class="d-block">Forgot password ?</a>
+        <a href="register.html" class="d-block">New account</a>
       </div>
     </div>
     <script src="api.js"></script>

@@ -21,8 +21,6 @@
 
   <body>
     <div class="d-flex vh-100">
-      <!-- ici menu  -->
-
       <aside id="sidebar">
         <h4 class="logo-1">
           <img
@@ -33,8 +31,11 @@
             height="100vh"
           />Omunitrix
         </h4>
+        <button class="nav-btn active" onclick="showPage('Feed')">
+          <i class="fa-solid fa-rss"></i> Feed
+        </button>
 
-        <button class="nav-btn active" onclick="showPage('dashboard')">
+        <button class="nav-btn" onclick="showPage('dashboard')">
           <i class="fa-solid fa-table-columns"></i> Dashboard
         </button>
 
@@ -176,7 +177,7 @@
           </section>
 
           <!-- ici les messages -->
-            <input type="checkbox" id="open-chat-1" hidden>
+          <input type="checkbox" id="open-chat-1" hidden />
           <section id="messages" class="page d-none">
             <div class="conversations">
               <h2>Messages</h2>
@@ -186,14 +187,16 @@
 
               <input type="search" placeholder="Search conversations..." />
 
-               <label class="chat-item" for="open-chat-1">
-          <label class="circle">DSJ</label>
-          <div>
-            <strong>Dr. Sarah Johnson</strong>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
-            <small>10:30</small>
-          </div>
-        </label>
+              <label class="chat-item" for="open-chat-1">
+                <label class="circle">DSJ</label>
+                <div>
+                  <strong>Dr. Sarah Johnson</strong>
+                  <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  </p>
+                  <small>10:30</small>
+                </div>
+              </label>
 
               <div class="chat-item">
                 <label class="circle">MC</label>
@@ -240,28 +243,25 @@
               </div>
             </div>
 
-           <div class="chat">
-       <div class="chat-box">
-  <div class="chat-header">
-    <strong>Dr. Sarah Johnson</strong>
-  </div>
+            <div class="chat">
+              <div class="chat-box">
+                <div class="chat-header">
+                  <strong>Dr. Sarah Johnson</strong>
+                </div>
 
-  <div class="messages">
-    <div class="bubble received">
-      Hello, the assignment deadline has been extended.
-    </div>
+                <div class="messages">
+                  <div class="bubble received">
+                    Hello, the assignment deadline has been extended.
+                  </div>
 
-    <div class="bubble sent">
-      Thank you for letting us know!
-    </div>
+                  <div class="bubble sent">Thank you for letting us know!</div>
 
-    <div class="bubble received">
-      Please submit before Friday 11:59 PM.
-    </div>
-  </div>
-</div>
-
-      </div>
+                  <div class="bubble received">
+                    Please submit before Friday 11:59 PM.
+                  </div>
+                </div>
+              </div>
+            </div>
           </section>
 
           <!-- ici la library -->
