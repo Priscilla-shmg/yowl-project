@@ -31,27 +31,27 @@
             height="100vh"
           />Omunitrix
         </h4>
-        <button class="nav-btn active" onclick="showPage('Feed')">
+        <button class="nav-btn active" onclick="showPage('Feed', event)">
           <i class="fa-solid fa-rss"></i> Feed
         </button>
 
-        <button class="nav-btn" onclick="showPage('dashboard')">
+        <button class="nav-btn" onclick="showPage('dashboard', event)">
           <i class="fa-solid fa-table-columns"></i> Dashboard
         </button>
 
-        <button class="nav-btn" onclick="showPage('messages')">
+        <button class="nav-btn" onclick="showPage('messages', event)">
           <i class="fa-solid fa-message"></i> Messages
         </button>
 
-        <button class="nav-btn" onclick="showPage('library')">
+        <button class="nav-btn" onclick="showPage('library', event)">
           <i class="fa-solid fa-book"></i> Library
         </button>
 
-        <button class="nav-btn" onclick="showPage('users')">
+        <button class="nav-btn" onclick="showPage('users', event)">
           <i class="fa-solid fa-users"></i> Users Management
         </button>
 
-        <button class="nav-btn" onclick="showPage('groups')">
+        <button class="nav-btn" onclick="showPage('groups', event)">
           <i class="fa-solid fa-layer-group"></i> Groups
         </button>
       </aside>
@@ -98,7 +98,7 @@
 
             <div class="card p-4 mb-4">
               <div class="d-flex gap-3">
-                <div class="avatar">A</div>
+                <div class="avatar">U</div>
 
                 <div class="flex-grow-1">
                   <strong id="feedUserName">User</strong>
