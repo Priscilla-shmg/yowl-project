@@ -4,7 +4,7 @@
 
 ### Prerequits
 
-- Node. js
+- Node.js
 - npm
 - Docker + Docker compose
 
