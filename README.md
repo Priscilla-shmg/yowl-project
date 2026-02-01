@@ -1,10 +1,10 @@
-<<<<<<< HEAD
 # B-TBM-100-PAR-1-1-yowl-11
 
 # Overview of the project
 
-🎯 Overview
-Omunitrix is a scholar-focused social platform that streamlines communication and resource sharing within educational institutions. Built with simplicity and efficiency in mind, it provides a unified workspace where students, teachers, and administrators can collaborate seamlessly.
+Overview:
+Omunitrix is a scholar-focused social platform which have communication and resource sharing within educational institutions. Built with simplicity and efficiency in mind, it provides a unified workspace where students, teachers, and administrators can collaborate seamlessly.
+
 Key Objectives:
 
 Centralize educational communication and resource management
@@ -12,16 +12,16 @@ Reduce time spent navigating between multiple platforms
 Provide role-specific functionalities for different user types
 Create an intuitive, efficient user experience
 
-🔍 Problem Statement
-Based on extensive research with students, teachers, and administrators, we identified several critical pain points in existing educational platforms:
+Problem Statement:
+Based on extensive research with students, teachers, and administrators, we saw that our current educational apps are kinda lackluster:
 
 Fragmented Communication: Users must switch between multiple platforms (email, LMS, messaging apps)
 Information Overload: Important notifications and assignments get lost in cluttered interfaces
 Inefficient Resource Sharing: Difficulty sharing and organizing educational materials
-Lack of Centralization: No single platform that addresses all stakeholder needs
+Lack of Centralization: No single platform that really have all the wanted features
 Complex Navigation: Time wasted searching for features and information
 
-💡 Solution
+Solution:
 Omunitrix addresses these challenges through:
 
 Unified Dashboard: Centralized view of notifications, schedule, and assignments
@@ -36,6 +36,8 @@ Role-Based Access: Customized experiences for students, teachers, and administra
 
 Node.js required
 
+
+
 -------------------------------------------------------------------------------------------
 
 # Justification of technical choices
@@ -44,9 +46,7 @@ Node.js required
 We decided to use HTML CSS JS for our frontend, Node JS for our backend and SQL with a Dockerfile for our database because We were more focus about how our project will look so we decided to do the frontend by using what we're already comfortable with.
 
 
-✨ Features
-For All Users
-Dashboard
+Now her's a list of all features and on how they'll be supposed to work (because we were more focus about the design but we still had a clear idea of how it's supposed to work):
 
 Notifications Center: Real-time updates on assignments, messages, and announcements
 Schedule Overview: Calendar integration with upcoming classes and deadlines
@@ -84,135 +84,19 @@ Bulk Operations: Import/export users, mass updates
 Analytics Dashboard: Platform usage statistics and insights
 Content Moderation: Monitor and manage platform content
 
-📊 Product Design Process
-Our design process followed a comprehensive user-centered approach:
-1. Research Phase
 
-Conducted observations of students, teachers, and administrators using existing platforms
-Identified pain points through surveys and interviews
-Analyzed competing products (Discord, Microsoft Teams, Google Classroom)
-Synthesized findings into actionable insights
+------------------------------------------------------------------------------------------
 
-Key Findings:
+Now for the design we wanted to have something simple, easy to use so everyone using our app will not be lost so Omunitrix would be more attractive to becoming users, here's basically the resume of our brainstorming, researchs and why we did it like that:
 
-78% of users found existing platforms cluttered and confusing
-Average time to find a specific resource: 3-5 minutes
-65% requested better notification management
-Need for unified platform identified across all user groups
 
-2. Personas Development
-Created three detailed personas representing our target users:
-Persona 1: Student (Alex)
+First of all, we analysed already existing educational plateforms and made a list of what is missing and afetr some feedback we had some informations: a good amount of users find those plateforms too confusing and lackluster, they rather have a simple designed app to quickly see their assignements, appointements etc... 
 
-Needs: Quick access to assignments, efficient communication with peers
-Frustrations: Missing important notifications, difficulty finding shared materials
-Goals: Stay organized, collaborate effectively on group projects
+So we made our ui/ux simple and then made personas and user journey mapping by using all of our three different profile to predict how it will go. 
 
-Persona 2: Teacher (Jordan)
+We also wanted to add a fun feature (Study roulette which is basically a roulette which will decide what subject you will work on if you have no idea) but because of lack of time and not necessary we abandonned the idea. Same for the dark mode.
 
-Needs: Easy content distribution, progress tracking, student engagement
-Frustrations: Managing multiple platforms, time-consuming administrative tasks
-Goals: Streamline teaching workflow, improve student outcomes
 
-Persona 3: Administrator (Morgan)
-
-Needs: Oversight of platform usage, user management, data analytics
-Frustrations: Lack of control, limited visibility into platform effectiveness
-Goals: Ensure platform adoption, maintain security, measure success
-
-3. User Journey Mapping
-Documented step-by-step interactions for each persona:
-
-Entry points and motivations
-Key interactions and touchpoints
-Pain points and opportunities
-Expected outcomes and benefits
-
-4. Wireframes
-Developed low-fidelity wireframes to establish:
-
-Information architecture
-Screen layouts and navigation flow
-Core functionality placement
-User interaction patterns
-
-Key Screens:
-
-Login/Authentication
-Dashboard (customized by role)
-Messaging interface
-Library/Resource center
-Group management
-Admin panel
-
-5. Mockups
-Created high-fidelity visual designs incorporating:
-
-Brand identity and color scheme
-Typography and spacing systems
-Component library and design patterns
-Responsive layouts for different screen sizes
-
-Design Principles:
-
-Simplicity: Clean, uncluttered interfaces
-Efficiency: Minimize clicks to accomplish tasks
-Consistency: Unified design language throughout
-Accessibility: WCAG 2.1 AA compliance
-
-6. Prototype
-Built interactive prototype using Figma:
-
-Clickable prototype demonstrating key user flows
-Micro-interactions and animations
-User testing scenarios
-Handoff specifications for development
-
-7. User Feedback
-Conducted usability testing with beta users:
-
-15 participants across all user roles
-Task completion rate: 92%
-Average satisfaction score: 4.3/5
-Identified and addressed 12 usability issues
-
-Key Improvements Made:
-
-Enhanced notification filtering options
-Simplified group creation process
-Added keyboard shortcuts for power users
-Improved mobile navigation patterns
-
-8. Prioritization
-Ranked features using MoSCoW method:
-Must Have (MVP):
-
-User authentication and authorization
-Dashboard with notifications
-Basic messaging functionality
-Document upload and sharing
-Group creation and management
-
-Should Have (Post-MVP):
-
-Video streaming capabilities
-Advanced search functionality
-Real-time collaborative editing
-Calendar integrations
-
-Could Have (Future):
-
-Mobile native applications
-AI-powered recommendations
-Advanced analytics and reporting
-Third-party integrations
-
-Won't Have (Current Scope):
-
-Gamification features
-Built-in video conferencing
-Payment processing
-Social media integrations
 
 -----------------------------------------------------------------------------------
 
@@ -241,30 +125,3 @@ We were asked to structure our docs on a precise way :
 |-- < source code of the web application >
 
 After we separated our documentation from our mvp for better clarity so we have the docs part (above) and the mvp part where all our technical work is.
-=======
-# B-TBM-100-PAR-1-1-yowl-11
-
-## Deployment instructions
-
-### Prerequits
-
-- Node. js
-- npm
-- Docker + Docker compose
-
-#### Backend
-
-- cd backend
-- npm install
-- npm start
-
-#### Frontend
-
-- cd frontend
-- npm install
-- npm start
-
-#### Docker run
-
-- docker compose up --build
->>>>>>> 325cbc9d024a2914ca3ac0f3ef9156903a49a42b
