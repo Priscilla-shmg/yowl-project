@@ -1,5 +1,3 @@
-# USER_JOURNEY
+# User journey
 
--------------------------------------------------------------------
-
-After making the personas, we simulated how each of them would use the app, making the user journey helped us to clearly see how different profile would use Omunitrix and if something was off/missing so we could correct/add it.
+This is how people (the three personas in this case) could use this social platform. It permits to see how they will use step by step, what habits and to see what could be the goods and bads points.

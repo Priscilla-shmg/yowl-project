@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # B-TBM-100-PAR-1-1-yowl-11
 
 # Overview of the project
@@ -240,3 +241,30 @@ We were asked to structure our docs on a precise way :
 |-- < source code of the web application >
 
 After we separated our documentation from our mvp for better clarity so we have the docs part (above) and the mvp part where all our technical work is.
+=======
+# B-TBM-100-PAR-1-1-yowl-11
+
+## Deployment instructions
+
+### Prerequits
+
+- Node. js
+- npm
+- Docker + Docker compose
+
+#### Backend
+
+- cd backend
+- npm install
+- npm start
+
+#### Frontend
+
+- cd frontend
+- npm install
+- npm start
+
+#### Docker run
+
+- docker compose up --build
+>>>>>>> 325cbc9d024a2914ca3ac0f3ef9156903a49a42b

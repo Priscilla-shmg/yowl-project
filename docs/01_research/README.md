@@ -1,8 +1,6 @@
-# RESEARCH
+# Research 
 
------------------------------------------------------------------
-
-
-Pour cette première partie de recherche, nous avons commencé par faire une liste de plusieurs réseaux sociaux populaires, de ce qu'ils apportaient aux utilisateurs, et nous avons imaginer utiliser l'un d'entre eux dans notre contexte pédagogique pour savoir ce qu'il manquait. Nous avons alors fait u
-
-First of all
+- We watch the needs of students, teachers, admnistration in the scholar social platforms.
+- We asked questions to see an overall of what are the problems and the needs they have.
+- We take as inspiration other socail media like Discord, Teams, etc... . 
+- With all that we make a small recap to start our project.

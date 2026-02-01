@@ -1,5 +1,3 @@
-# PITCH
+# Structure
 
------------------------------------------------------------------------
-
-For the pitch we prepared a classic presentation: the introduction of our product, the problematic, how our app will be used etc... Stay tuned.
+we decide to make the proposed structure of the repository with a docs in which each part is complet and a mvp for our application.
